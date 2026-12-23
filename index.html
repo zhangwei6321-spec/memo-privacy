@@ -20,29 +20,64 @@ a{color:#0a7cff}
 </head>
 <body>
 <h1>memo便签 · 隐私政策</h1>
-<div class="sub">生效日期：2026 年 12 月 14 日</div>
+<div class="sub">生效日期：2026 年 12 月 23 日</div>
 
-<h2>一、我们不收集任何个人信息</h2>
-<p>本 App 不需要注册账号，不收集姓名、手机号、邮箱、位置轨迹、设备标识符，不包含任何第三方统计、广告或数据分析 SDK。开发者在任何情况下都无法读取你在 App 内创建的内容。</p>
+<p>本隐私政策适用于 memo便签（iPhone、iPad 与 Mac，Bundle ID：com.kafuqia.memo）。我们尽量用直白的语言说明：App 会处理哪些数据、为什么处理、数据去了哪里，以及你可以如何控制。</p>
+
+<h2>一、概述</h2>
+<p>memo便签是一款以本地存储为主的笔记、待办、日记与打卡工具。开发者<strong>不运营用于接收用户内容的服务器</strong>，无法读取你写在 App 里的内容。App 不包含广告、第三方统计或数据分析 SDK，不会跨 App 追踪你，也不会出售你的数据。</p>
+<p>以下功能涉及把数据发送到设备以外，均只在你主动使用或授权时发生：<strong>可选的 iCloud 同步</strong>、<strong>可选的「通过 Apple 登录」</strong>、<strong>可选的地点与天气记录</strong>。不开启这些功能，你仍然可以使用本地记录功能。</p>
 
 <h2>二、你的数据存在哪里</h2>
 <ul>
-  <li>你创建的笔记、待办、日记、打卡、目标与附件，默认只保存在你的设备本地。</li>
-  <li>如果你选择登录 iCloud 并在 App 内点「立即同步 iCloud」，数据会存入你本人 Apple 账户下的 iCloud 私有数据库（CloudKit）。这部分数据由 Apple 托管，只有登录同一 Apple 账户的设备能访问，开发者无法读取。</li>
+  <li><strong>本地存储</strong>：你创建的笔记、待办、日记、打卡、目标、显示名称以及插入的图片、视频和附件，保存在你的设备本地（App 沙盒目录，或你在 Mac 上主动选择的保存位置）。</li>
+  <li><strong>iCloud 同步（可选）</strong>：当你在 App 内登录 Apple 账户并点击「立即同步 iCloud」时，上述数据会通过 Apple 的 CloudKit 写入<strong>你本人 Apple 账户下的 iCloud 私有数据库</strong>。这部分数据由 Apple 托管，只有登录同一 Apple 账户的设备能访问，开发者无法读取，也没有开发者服务器的副本。iCloud 服务由 Apple 提供，适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</li>
+  <li><strong>不同步也可以使用</strong>：每个本地账户的数据独立保存在本机，不会自动上传；只有你主动点击同步，才会写入你的 iCloud 私有数据库。</li>
 </ul>
 
-<h2>三、权限说明</h2>
+<h2>三、通过 Apple 登录（可选）</h2>
+<p>你可以选择使用 Apple 账户「一键登录」。使用「通过 Apple 登录」时，Apple 会在你确认后向我们返回：你的<strong>姓名</strong>、<strong>邮箱地址</strong>（你可以选择隐藏邮箱，此时 Apple 提供中继邮箱）以及一个<strong>匿名用户标识符</strong>。这些信息仅用于：显示账户名称、区分不同的本地账户、把本地数据与你的同步账户关联。</p>
+<p>这些登录信息只保存在你的设备本地；在你主动同步时，会随笔记数据存入你本人的 iCloud 私有数据库。它们不会发送给开发者运营的服务器（开发者没有这样的服务器），不会用于广告或追踪。你可以不登录 Apple 账户，仅使用本机账户。</p>
+
+<h2>四、定位、地点与天气（可选）</h2>
 <ul>
-  <li><strong>相册</strong>：仅在你主动插入图片 / 视频时读取你选中的文件。</li>
-  <li><strong>定位</strong>：仅在你允许时用于给笔记记录地点与天气，不后台定位、不上传。</li>
-  <li><strong>通知</strong>：仅用于你设置的待办提醒。</li>
+  <li><strong>何时获取</strong>：只有你在系统弹窗中允许「使用 App 时定位」，并在新建或编辑笔记、待办、日记时由 App 请求环境信息，才会获取当前位置（经度、纬度；精度约百米级）。App 不会在后台持续定位，不会在你未授权时获取位置。</li>
+  <li><strong>地点名称</strong>：经纬度会交给 Apple 的系统定位与逆地理编码服务（Core Location / CLGeocoder），由 Apple 换算成城市、地区等地点名称。Apple 处理这些信息适用其自身隐私政策。</li>
+  <li><strong>天气</strong>：查询天气时，App 会把当前的<strong>经纬度</strong>发送给第三方天气服务 <strong>Open-Meteo</strong>（接口地址：<a href="https://api.open-meteo.com">api.open-meteo.com</a>；隐私说明：<a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a>），以获取当前气温和天气状况。该请求不包含你的姓名、邮箱或笔记内容。Open-Meteo 的运营方表示其服务器日志可能包含访问 IP 与查询坐标，并会在最多 90 天内删除日志；其日志保留与使用受 Open-Meteo 自身条款约束。</li>
+  <li><strong>保存什么</strong>：获取到的经度、纬度、地点名称、气温、天气代码/文字会附在你当时正在编辑的笔记、待办或日记中，并保存在本机；如你主动同步 iCloud，它们也会随内容存入你的 iCloud 私有数据库。开发者无法读取。</li>
+  <li><strong>你的选择</strong>：你可以随时在系统「设置 → 隐私与安全性 → 定位服务」中关闭 memo便签的定位权限。拒绝定位不影响笔记、待办、日记、打卡等任何其他功能，只是不再自动记录地点与天气。</li>
 </ul>
 
-<h2>四、数据删除</h2>
-<p>在 App 内删除笔记即从设备移除；删除 App 会一并删除本地数据。iCloud 中的数据可在「设置 → Apple 账户 → iCloud → 管理账户存储」中删除。</p>
+<h2>五、照片、文件与通知</h2>
+<ul>
+  <li><strong>照片 / 视频 / 文件</strong>：只有你主动点击插入时，App 才通过系统选择器读取你选中的文件，并复制到 App 自己的存储（或随你导出的压缩包保存到你选择的位置）。App 不会浏览你未选择的照片或文件。导入/导出压缩包时，文件只会在你选择的路径与本机 App 数据之间读写。附件如随数据同步，会存入你本人的 iCloud 私有数据库。</li>
+  <li><strong>通知</strong>：Todo 的倒计时、番茄钟等到点提醒通过系统本地通知发送，仅在你的设备上处理；App 不运营推送服务器。</li>
+  <li><strong>不申请的权限</strong>：本 App 不访问通讯录、麦克风、相机、健康数据，也不使用广告标识符（IDFA）。</li>
+</ul>
 
-<h2>五、联系方式</h2>
-<p>邮箱：<a href="mailto:zhangwei6321@gmail.com">zhangwei6321@gmail.com</a></p>
+<h2>六、第三方服务</h2>
+<ul>
+  <li><strong>Apple（iCloud / CloudKit、Sign in with Apple、Core Location / CLGeocoder）</strong>：用于可选的多设备同步、可选登录、系统定位与地点名解析。见 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</li>
+  <li><strong>Open-Meteo</strong>：用于按经纬度查询天气，接收经纬度和常规网络请求信息（如 IP 地址）。见 <a href="https://open-meteo.com/en/terms">Open-Meteo Terms &amp; Privacy</a>。</li>
+</ul>
+<p>除上述情形外，开发者不会向任何第三方出售、出租或共享你的个人数据；不会将数据用于跨 App 追踪、广告投放或数据经纪。</p>
+
+<h2>七、数据保留与删除</h2>
+<ul>
+  <li><strong>本地数据</strong>：在 App 内删除笔记会从本机移除对应内容；卸载 App 会清除 App 沙盒中的本地数据（你主动导出到其他位置的文件除外）。</li>
+  <li><strong>iCloud 数据</strong>：如果你使用过同步，可在 App 内或用系统「设置 → Apple 账户 → iCloud → 管理账户存储」删除本 App 的 iCloud 数据；删除 App 本身不会自动删除 iCloud 中的副本。退出 Apple 登录或删除本地账户不会自动删除已同步到 iCloud 的数据。</li>
+  <li><strong>Open-Meteo 日志</strong>：由 Open-Meteo 按其自身政策保留与删除，开发者无法访问或删除其日志。</li>
+  <li><strong>开发者服务器</strong>：开发者没有保存上述数据的服务器，因此没有可供查阅或删除的开发者侧副本。</li>
+</ul>
+
+<h2>八、未成年人</h2>
+<p>memo便签不是面向 13 岁以下儿童设计的产品，也不会有意收集儿童的个人信息。本 App 的大部分内容完全保存在你的设备本地。</p>
+
+<h2>九、本政策的更新</h2>
+<p>如果 App 的数据处理方式发生变化，我们会更新本页面并在 App 新版本中同步修订 App Store 的隐私信息。更新后的政策自本页顶部标注的生效日期起适用。</p>
+
+<h2>十、联系我们</h2>
+<p>如对本政策或数据处理有任何疑问、意见或删除请求，请发送邮件至：<a href="mailto:zhangwei6321@gmail.com">zhangwei6321@gmail.com</a>。我们会在合理期限内回复。</p>
 
 <hr>
 <p class="sub">本页内容适用于 memo便签（iOS / iPadOS / macOS），Bundle ID：com.kafuqia.memo。</p>
